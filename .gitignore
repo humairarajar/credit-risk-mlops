@@ -1,5 +1,5 @@
 cs-training.csv
 mlruns/
-*.pkl
+
 __pycache__/
 mlflow.db
