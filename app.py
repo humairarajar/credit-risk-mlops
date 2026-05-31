@@ -57,3 +57,7 @@ def predict(data: LoanApplication):
         "result": "Risky ❌" if prediction == 1 else "Safe ✅",
         "risk_probability": round(float(probability), 2)
     }
+# Run the app
+if __name__ == "__main__":
+    import uvicorn
+    uvicorn.run(app, host="0.0.0.0", port=7860)
